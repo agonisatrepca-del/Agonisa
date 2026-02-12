@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapësi i Ëmbëlsirave 🍭</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="game-container">
+        <!-- Background Elements -->
+        <div id="clouds">
+            <div class="cloud c1">☁️</div>
+            <div class="cloud c2">☁️</div>
+            <div class="cloud c3">☁️</div>
+        </div>
+
+        <!-- Score Board -->
+        <div id="score-board">
+            Points: <span id="score">0</span> | Time: <span id="timer">2:00</span> | Level: <span id="level">1</span>
+        </div>
+
+        <!-- Sounds -->
+        <audio id="sound-good" src="https://assets.mixkit.co/sfx/preview/mixkit-arcade-game-jump-coin-216.mp3"></audio>
+        <audio id="sound-bad"
+            src="https://assets.mixkit.co/sfx/preview/mixkit-player-losing-or-failing-2042.mp3"></audio>
+
+        <!-- Game Over / Start Screen -->
+        <div id="message-overlay" class="hidden">
+            <h1 id="message-title">Game Over</h1>
+            <p id="message-text">Score 20 points to win!</p>
+            <button id="restart-btn" onclick="startGame()">Start Game</button>
+        </div>
+
+        <!-- The player's basket -->
+        <div id="basket">🧺</div>
+
+        <!-- The ground -->
+        <div id="ground"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
